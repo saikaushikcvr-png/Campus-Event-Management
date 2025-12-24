@@ -1,0 +1,5 @@
+function display(){
+    let v = window.prompt("Enter Your Name");
+    document.getElementById("output").textContent = 
+        `Thanks for Registration ${v}!`;
+}
